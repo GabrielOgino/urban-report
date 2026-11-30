@@ -1,4 +1,5 @@
 package br.com.urbanreport.model;
+
 import br.com.urbanreport.exception.InvalidStatusTransitionException;
 import org.junit.jupiter.api.Test;
 
@@ -16,7 +17,7 @@ class ReportTest {
     }
 
     @Test
-    void changeStatusShouldUpdateStatus(){
+    void changeStatusShouldUpdateStatus() {
 
         Report report = new Report("Luz queimada", "Teste", ReportCategory.STREET_LIGHTING, -24.77, -87.90);
         report.changeStatus(ReportStatus.IN_PROGRESS);
@@ -43,4 +44,4 @@ class ReportTest {
     }
 
 
-    }
+}

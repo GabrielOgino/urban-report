@@ -1,7 +1,7 @@
 package br.com.urbanreport.exception;
 
-public class InvalidStatusTransitionException extends  RuntimeException{
-    public InvalidStatusTransitionException(String message){
+public class InvalidStatusTransitionException extends RuntimeException {
+    public InvalidStatusTransitionException(String message) {
         super(message);
     }
 }
